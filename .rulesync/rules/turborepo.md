@@ -1,3 +1,10 @@
+---
+root: false
+targets: ["*"]
+description: "Turborepo 使用注意事項"
+globs: ["**/*"]
+---
+
 <!-- BEGIN:turborepo-agent-rules -->
 
 # This is NOT the Turborepo you know
